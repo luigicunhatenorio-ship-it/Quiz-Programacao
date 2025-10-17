@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz de Programação</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Botão de modo escuro -->
+    <button class="theme-toggle" id="themeToggle">🌙</button>
+
+    <!-- Tela inicial -->
+    <div id="start-screen" class="start-screen">
+        <h2>Bem-vindo ao Quiz de Programação!</h2>
+        <p>Digite seu nome para começar:</p>
+        <input type="text" id="user-name" placeholder="Seu nome" />
+        <button id="start-btn" class="btn">Começar Quiz</button>
+    </div>
+
+    <!-- Container principal do quiz -->
+    <div id="quiz-container" class="app_quiz" style="display: none;">
+        <h1>Quiz de Programação</h1>
+
+        <div class="quiz">
+            <h2 id="question">AS QUESTÕES VÃO AQUI</h2>
+            <div id="answers-buttons"></div>
+        </div>
+
+        <button id="next-btn" style="display: none;">Próxima</button>
+
+        <!-- Container do gráfico -->
+        <div id="graficoContainer">
+            <canvas id="graficoPizza"></canvas>
+        </div>
+    </div>
+
+    <!-- Script principal -->
+    <script src="script.js"></script>
+</body>
+</html>
